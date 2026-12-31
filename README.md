@@ -1,33 +1,31 @@
-# Strike Arena — Browser FPS
+# Strike Arena — Dust Operations
 
-A small, original browser-based first-person shooter prototype built with Three.js.
+A browser-playable, original 3D FPS prototype inspired by classic tactical shooters.
 
-## Play
-Open `index.html` through a local static server or publish the repository with GitHub Pages.
-The game imports Three.js from jsDelivr, so an internet connection is required.
+## Run
+Publish the repository with GitHub Pages using `main` and `/ (root)`. Open the published site in a desktop browser. An internet connection is required for the Three.js module loaded from jsDelivr.
 
 ## Controls
-- `W A S D` — move
-- Mouse — look around
-- Left mouse button — fire
-- `R` — reload
-- `Shift` — sprint
-- `Esc` — pause / release mouse
+- W / A / S / D — move
+- Mouse — look
+- Left mouse — fire
+- Space — jump
+- Ctrl — crouch
+- Shift — sprint
+- R — reload
+- 1 / 2 / 3 — rifle / sidearm / knife
+- G — throw HE grenade
+- F — flashbang effect
+- Esc — pause / release pointer
 
-## Features
-- First-person camera and pointer-lock mouse look
-- Simple arena map with cover
-- Original primitive 3D weapon and bot models
-- Shooting, hit detection, ammo, reload, health and rounds
-- Responsive canvas rendering
+## Included
+- Textured desert arena, walls, alleys and crates
+- First-person weapon meshes and enemy character meshes
+- Shooting, hit detection, bots, health, armor, ammo, reload and rounds
+- Jumping, crouching and sprinting
 
-## Assets and scope
-All models in this prototype are original primitive meshes generated in code. It does not include Counter-Strike, CS 1.6, Valve, or other third-party game assets, maps, sounds, logos, or models.
-
-## Run locally
-Because the project uses JavaScript modules, serve the folder over HTTP, for example:
-`python3 -m http.server 8000`
-Then open `http://localhost:8000`.
+## Asset and trademark note
+This is an original prototype. Its geometry and textures are newly created for this project. It does not contain Counter-Strike, CS 1.6, Valve, Dust2, or other third-party proprietary game files. It is not an exact recreation of Counter-Strike 1.6 and does not include licensed original models, sounds or maps.
 
 ## License
-MIT
+MIT for the code and original textures in this repository.
